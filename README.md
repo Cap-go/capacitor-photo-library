@@ -126,8 +126,6 @@ The native implementations cache exported files inside the application cache
 directory. You can safely delete the `photoLibrary` folder under the cache if
 you need to free up space.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -142,6 +140,8 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/capacitor-media-saver`](https://github.com/Cap-go/capacitor-media-saver) ([docs](https://capgo.app/docs/plugins/media-saver/)) — Read/browse albums and photos with `capacitor-photo-library`; save photos, videos, and GIFs back to Camera Roll / Gallery with `capacitor-media-saver`.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
