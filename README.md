@@ -128,6 +128,21 @@ you need to free up space.
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Need more features? Full-suite Capgo plugins
+
+This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
+
+- [`@capgo/capacitor-file-picker`](https://github.com/Cap-go/capacitor-file-picker) ([docs](https://capgo.app/docs/plugins/file-picker/)) — Need more than Selecting user photos and videos from the device photo library (`pickMedia`)? `@capgo/capacitor-file-picker` includes this plus General document/file picking (`pickFiles`), folder picking (`pickDirectory`), MIME filtering, and HEIC-to-JPEG conversion.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-media-saver`](https://github.com/Cap-go/capacitor-media-saver) ([docs](https://capgo.app/docs/plugins/media-saver/)) — Read/browse albums and photos with `capacitor-photo-library`; save photos, videos, and GIFs back to Camera Roll / Gallery with `capacitor-media-saver`.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`checkAuthorization()`](#checkauthorization)
