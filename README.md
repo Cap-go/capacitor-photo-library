@@ -138,7 +138,6 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 ### Complementary Capgo plugins
 
 - [`@capgo/capacitor-media-saver`](https://github.com/Cap-go/capacitor-media-saver) ([docs](https://capgo.app/docs/plugins/media-saver/)) — Read/browse albums and photos with `capacitor-photo-library`; save photos, videos, and GIFs back to Camera Roll / Gallery with `capacitor-media-saver`.
-
 <!-- capgo-related-plugins:end -->
 
 ## API
