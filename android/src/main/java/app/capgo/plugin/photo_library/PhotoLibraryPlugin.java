@@ -40,7 +40,7 @@ import java.util.concurrent.Executors;
 )
 public class PhotoLibraryPlugin extends Plugin {
 
-    private final String pluginVersion = "9.0.1";
+    private final String pluginVersion = "9.0.2";
 
     static final String PERMISSION_MEDIA = "media";
     static final String PERMISSION_MEDIA_PARTIAL = "media_partial";
