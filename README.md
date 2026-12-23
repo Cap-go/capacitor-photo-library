@@ -1,6 +1,6 @@
-# @capgo/capacitor-photo-library
+# Capacitor Photo Library Plugin
 
-Build your own photo gallery in your Capacitor app: list albums, page through photos and videos with thumbnails, or open the native picker without full library access.
+Build your own photo gallery in your Capacitor app: list albums, page through photos and videos with thumbnails, or open the native picker without full library access. `@capgo/capacitor-photo-library` is a Capacitor plugin for iOS and Android, usable in Ionic and plain Capacitor apps.
 
 <a href="https://capgo.app/?ref=plugin_photo_library"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-photo-library" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
@@ -13,7 +13,7 @@ Build your own photo gallery in your Capacitor app: list albums, page through ph
 > 🤖 **Building with an AI coding agent?** Install [Capgo skills](https://capgo.app/skills/?ref=plugin_photo_library) so Claude Code, Codex, Cursor, Copilot, or Gemini CLI know how to install and use `@capgo/capacitor-photo-library` in your Capacitor app: `npx skills add Cap-go/capgo-skills`. Then ask your agent: *"Add @capgo/capacitor-photo-library to my Capacitor app and wire it up."* [Agent setup guides](https://capgo.app/agents/?ref=plugin_photo_library) · [Hosted MCP](https://capgo.app/docs/ai/mcp/?ref=plugin_photo_library)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Cap-go/capacitor-photo-library/main/assets/github-social-preview.png" alt="@capgo/capacitor-photo-library for Capacitor apps" width="300" />
+  <img src="https://raw.githubusercontent.com/Cap-go/capacitor-photo-library/main/assets/github-social-preview.png" alt="Capacitor photo library and Ionic photo gallery plugin for iOS and Android" width="300" />
 </p>
 
 ## Built and maintained with AI
@@ -38,9 +38,9 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 
 ## Documentation
 
-The most complete doc is available here: https://capgo.app/docs/plugins/photo-library/
+Read the full [Capacitor Photo Library plugin documentation](https://capgo.app/docs/plugins/photo-library/) on the Capgo docs.
 
-## Compatibility
+## Capacitor version compatibility
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
@@ -65,7 +65,7 @@ Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compil
 
 No plugin API was removed: the JavaScript API of v9 is the same as v8.
 
-## Install
+## Install the Capacitor Photo Library plugin
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
 
@@ -133,14 +133,14 @@ you need to free up space.
 
 This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
 
-- [`@capgo/capacitor-file-picker`](https://github.com/Cap-go/capacitor-file-picker) ([docs](https://capgo.app/docs/plugins/file-picker/)) — Need more than Selecting user photos and videos from the device photo library (`pickMedia`)? `@capgo/capacitor-file-picker` includes this plus General document/file picking (`pickFiles`), folder picking (`pickDirectory`), MIME filtering, and HEIC-to-JPEG conversion.
+- [`@capgo/capacitor-file-picker`](https://github.com/Cap-go/capacitor-file-picker) ([docs](https://capgo.app/docs/plugins/file-picker/)): Need more than Selecting user photos and videos from the device photo library (`pickMedia`)? `@capgo/capacitor-file-picker` includes this plus General document/file picking (`pickFiles`), folder picking (`pickDirectory`), MIME filtering, and HEIC-to-JPEG conversion.
 
 ### Complementary Capgo plugins
 
-- [`@capgo/capacitor-media-saver`](https://github.com/Cap-go/capacitor-media-saver) ([docs](https://capgo.app/docs/plugins/media-saver/)) — Read/browse albums and photos with `capacitor-photo-library`; save photos, videos, and GIFs back to Camera Roll / Gallery with `capacitor-media-saver`.
+- [`@capgo/capacitor-media-saver`](https://github.com/Cap-go/capacitor-media-saver) ([docs](https://capgo.app/docs/plugins/media-saver/)): Read/browse albums and photos with `capacitor-photo-library`; save photos, videos, and GIFs back to Camera Roll / Gallery with `capacitor-media-saver`.
 <!-- capgo-related-plugins:end -->
 
-## API
+## Capacitor Photo Library plugin API
 
 <docgen-index>
 
